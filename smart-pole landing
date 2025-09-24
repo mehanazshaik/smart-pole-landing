@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Alert Pole - Traffic Safety Solution</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+      color: #333;
+      background-color: #f5f5f5;
+    }
+    header {
+      background: #00796b;
+      color: #fff;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+    header p {
+      margin: 10px 0 20px;
+      font-size: 1.2rem;
+    }
+    .cta-button {
+      background: #f44336;
+      color: #fff;
+      padding: 15px 30px;s
+      text-decoration: none;
+      font-size: 1.1rem;
+      border-radius: 5px;
+    }
+    section {
+      padding: 40px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    section h2 {
+      text-align: center;
+      color: #00796b;
+      margin-bottom: 30px;
+    }
+    .features, .benefits {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-around;
+      gap: 20px;
+    }
+    .card {
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      flex: 1 1 250px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    .card h3 {
+      margin-top: 0;
+      color: #00796b;
+    }
+    footer {
+      background: #333;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+    }
+    footer a {
+      color: #f44336;
+      text-decoration: none;
+      margin: 0 10px;
+    }
+    @media(max-width: 600px) {
+      header h1 {
+        font-size: 2rem;
+      }
+      .features, .benefits {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header Section -->
+  <header>
+    <h1>Revolutionize Traffic Safety with Smart Alert Poles</h1>
+    <p>Prevent accidents, save lives, and make roads safer with our innovative smart signal system.</p>
+    <a href="#contact" class="cta-button">Request a Demo</a>
+  </header>
+
+  <!-- Unique Value Proposition -->
+  <section>
+    <h2>Why Choose Our Smart Pole?</h2>
+    <p style="text-align:center; max-width:800px; margin:auto;">
+      Real-time alerts for drivers to prevent collisions, durable metal design with clear LED signals, easy installation and low maintenance. Enhance pedestrian and traffic safety in urban areas with our smart solution.
+    </p>
+  </section>
+
+  <!-- Features Section -->
+  <section>
+    <h2>Features You’ll Love</h2>
+    <div class="features">
+      <div class="card">
+        <h3>Automatic Alerts</h3>
+        <p>Red signal activates automatically when vehicles approach.</p>
+      </div>
+      <div class="card">
+        <h3>Energy Efficient</h3>
+        <p>Long-lasting LED indicators for low power consumption.</p>
+      </div>
+      <div class="card">
+        <h3>Durable Design</h3>
+        <p>Weather-resistant metal pole built to last.</p>
+      </div>
+      <div class="card">
+        <h3>Easy Maintenance</h3>
+        <p>Simple interface for quick monitoring and upkeep.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Benefits Section -->
+  <section>
+    <h2>The Impact</h2>
+    <div class="benefits">
+      <div class="card">
+        <h3>Reduce Accidents</h3>
+        <p>Alert drivers instantly and prevent collisions.</p>
+      </div>
+      <div class="card">
+        <h3>Support Traffic Authorities</h3>
+        <p>Smart monitoring system for safer roads.</p>
+      </div>
+      <div class="card">
+        <h3>Protect Communities</h3>
+        <p>Ensure pedestrian safety in busy urban areas.</p>
+      </div>
+      <div class="card">
+        <h3>Cost Effective</h3>
+        <p>Reliable solution with low installation and maintenance costs.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Call to Action Section -->
+  <section id="contact">
+    <h2>Get Started Today</h2>
+    <p style="text-align:center; max-width:800px; margin:auto;">
+      Contact us for a free demo or consultation. Stay ahead in traffic safety technology.
+    </p>
+    <div style="text-align:center; margin-top:20px;">
+      <a href="mailto:info@smartpole.com" class="cta-button">Email Us</a>
+      <a href="tel:+911234567890" class="cta-button">Call Now</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Smart Alerts Pole. All Rights Reserved.</p>
+    <p>
+      <a href="#">Facebook</a> | 
+      <a href="#">Instagram</a> | 
+      <a href="#">LinkedIn</a>
+    </p>
+  </footer>
+
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+</body>
+</html>
